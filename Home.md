@@ -1,1 +1,1 @@
-Welcome to the 2019-DeepSpace-MetallicThunder wiki!
+Welcome to the MetallicThunder 2019 wiki!
