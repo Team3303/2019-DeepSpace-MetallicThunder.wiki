@@ -1,4 +1,3 @@
-## Set Up Your Laptop for Programming
 The first thing you'll need to do is to follow the instructions [here](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027503-installing-c-and-java-development-tools-for-frc) to download the code editor, programming language, and WPILib libraries+extensions which lets us program and control the Robot's code.
 ​
 After you follow the instructions on that site, you will want to install `git`, which the popular tool that lets teams work together on code. GitHub uses git, of course, you probably are reading this on GitHub!
