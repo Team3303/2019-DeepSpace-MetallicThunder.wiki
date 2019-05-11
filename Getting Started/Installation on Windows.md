@@ -1,0 +1,2 @@
+1. First, you want to download the fast and speedy installer. Your Windows machine is probably running on a 64-bit proccessor, so here is a quick download link: [quick download link](https://github.com/wpilibsuite/allwpilib/releases/download/v2019.4.1/WPILibInstaller_Windows64-2019.4.1.zip)  
+   If you are already aware that your Windows machine is on a 32-bit proccessor, then the list of downloads can be seen here: [WPILib Releases](https://github.com/wpilibsuite/allwpilib/releases)
