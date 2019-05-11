@@ -1,6 +1,3 @@
-# 2019-DeepSpace-MetallicThunder
-## Description
-This is our (FRC Team 3303's) code repository for FRC2019 Robot Code.
 ## Set Up Your Laptop for Programming
 The first thing you'll need to do is to follow the instructions [here](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027503-installing-c-and-java-development-tools-for-frc) to download the code editor, programming language, and WPILib libraries+extensions which lets us program and control the Robot's code.
 ​
